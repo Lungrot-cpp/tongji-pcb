@@ -1,0 +1,76 @@
+{
+  "night": {
+    "outline_mm": [
+      0.0,
+      0.0,
+      98.0,
+      78.0
+    ],
+    "holes": 9,
+    "hole_wall_mm2": 53.281411404882896,
+    "T": {
+      "copper_area_mm2": 1925.3230452979005,
+      "open_mm2": 1317.8368807081504,
+      "exposed_excl_drill_mm2": 1307.1739721437218,
+      "silk_to_window_mm": 0.2655505682106925,
+      "copper_edge_mm": 0.7011400000000001,
+      "gap_distinct_islands_mm": [
+        0.18,
+        0.3,
+        0.25336
+      ],
+      "min_mask_copper_overlap_mm": 0.05710005800930038
+    },
+    "B": {
+      "copper_area_mm2": 7404.966094225199,
+      "open_mm2": 21.172992683599997,
+      "exposed_excl_drill_mm2": 10.510084119171253,
+      "silk_to_window_mm": 2.4450000000000003,
+      "copper_edge_mm": 0.6799948645024475,
+      "gap_distinct_islands_mm": [
+        null,
+        7.58177,
+        0.6346
+      ],
+      "min_mask_copper_overlap_mm": 2.7449999999999903
+    },
+    "upper_cm2": 13.922912847966332
+  },
+  "wave": {
+    "outline_mm": [
+      0.0,
+      0.0,
+      98.0,
+      68.0
+    ],
+    "holes": 12,
+    "hole_wall_mm2": 31.667253948185117,
+    "T": {
+      "copper_area_mm2": 913.9823705710512,
+      "open_mm2": 492.4602855598479,
+      "exposed_excl_drill_mm2": 489.8403032687077,
+      "silk_to_window_mm": 0.22498723563792997,
+      "copper_edge_mm": 0.7199999999999989,
+      "gap_distinct_islands_mm": [
+        0.2009,
+        0.1417,
+        0.21497
+      ],
+      "min_mask_copper_overlap_mm": 0.05915422200044087
+    },
+    "B": {
+      "copper_area_mm2": 6438.5660942252,
+      "open_mm2": 10.2851990516,
+      "exposed_excl_drill_mm2": 7.665216760459519,
+      "silk_to_window_mm": 4.420231436401703,
+      "copper_edge_mm": 0.6799948645024475,
+      "gap_distinct_islands_mm": [
+        null,
+        6.95379,
+        0.66
+      ],
+      "min_mask_copper_overlap_mm": 3.81
+    },
+    "upper_cm2": 5.34412738559633
+  }
+}
